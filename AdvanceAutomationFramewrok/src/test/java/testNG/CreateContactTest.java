@@ -62,16 +62,14 @@ wlib.switchToChildWindow(driver);
 
 SelectCampaignPage scp=new SelectCampaignPage(driver);
 scp.getSearchTf().sendKeys(searchInput);
-//Thread.sleep(2000);
 scp.getSelBtn().click();
 
 wlib.switchToParentWindow(driver, parentWindowId);
 
 ccp.getCreConBtn().click();
-
+//git conflict
 // Capturing the toast msg
- hp.verifyMsgContact(driver, title);
- 
+ hp.verifyMsgContact(driver, contactName);
   }
   }
 

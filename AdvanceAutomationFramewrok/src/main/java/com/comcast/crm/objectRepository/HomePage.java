@@ -190,7 +190,7 @@ public String verifyMsgContact(WebDriver driver, String textMsg) throws Throwabl
 	String msg = verifyToastMsg.getText(); 
 	System.out.println(msg);
 	Assert.assertEquals("Contact "+textMsg+" Successfully Added", msg);
-	//Thread.sleep(1000);
+	Thread.sleep(1000);
 	closeMessageBtn.click(); 
 	Thread.sleep(1000); 
 	return msg;	

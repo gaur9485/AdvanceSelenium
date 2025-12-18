@@ -5,12 +5,12 @@
     <classes>
       <class name="testNG.CreateContactTest">
         <methods>
-          <include name="afterMethod"/>
           <include name="beforeTest"/>
+          <include name="afterMethod"/>
           <include name="afterSuite"/>
           <include name="beforeSuite"/>
-          <include name="AfterClass"/>
           <include name="afterTest"/>
+          <include name="AfterClass"/>
           <include name="beforeMethod"/>
           <include name="beforeClass"/>
           <include name="createContactWithMandatoryDetails"/>
