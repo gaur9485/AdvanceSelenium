@@ -68,7 +68,7 @@ scp.getSelBtn().click();
 wlib.switchToParentWindow(driver, parentWindowId);
 
 ccp.getCreConBtn().click();
-//conflict
+//conflict from github
 // Capturing the toast msg
  hp.verifyMsgContact(driver, title);
  
