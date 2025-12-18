@@ -42,7 +42,7 @@ public class CreateContactTest extends BaseClass {
 		String mobile = elib.toReadDataFromExcel(EXCEL_PATH_CONTACT,"Contact", 1, 3);
 		String searchInput = elib.toReadDataFromExcel(EXCEL_PATH_CONTACT,"Contact", 1, 4);
 		//String tarSize = elib.toReadDataFromExcel("Contact", 1, 5);
-//conflict from eclipse		
+//conflict resolved	
 String parentWindowId = driver.getWindowHandle();
 
 long ranNum = jlib.getTenDigitRandomNumber();
@@ -67,6 +67,10 @@ scp.getSelBtn().click();
 wlib.switchToParentWindow(driver, parentWindowId);
 
 ccp.getCreConBtn().click();
+//<<<<<<< HEAD
+//=======
+//conflict from github
+//>>>>>>> branch 'master' of https://github.com/gaur9485/AdvanceSelenium
 // Capturing the toast msg
  hp.verifyMsgContact(driver, contactName);
   }
